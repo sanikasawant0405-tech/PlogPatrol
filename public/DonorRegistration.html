@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plogging Website - About Us</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/UserRegistration.css">
+  
+</head>
+
+<body>
+    <!-- Main Content -->
+    <div id="content">
+        <div class="dashboard">
+            <img src="images/BLogo.png" alt="Logo" class="logo">
+            <nav class="nav-links">
+                <a href="Loader.html">Home</a>
+                <a href="UserLogin.html">User Login</a>
+                <a href="Donorlogin.html">Donor Login</a>
+                <a href="Events.html">Events</a>
+                <a href="Gallery.html">Gallery</a>
+            </nav>
+        </div>
+
+        <!-- Registration Form Section -->
+        <div class="registration-container">
+            <div class="registration-form">
+                <h1>Registration</h1>
+                <form name="registrationForm" method="post" action="/DonorRegistration" >
+                    <label>UserID:</label>
+                    <input type="text" placeholder="Enter Username" name="d_userid" required>
+
+                    <label>Password:</label>
+                    <input type="password" placeholder="Enter Password" name="d_password" required>
+
+                    <label>Confirm Password:</label>
+                    <input type="password" placeholder="Enter Password" name="dconfirmPassword" required>
+
+                    <label for="ques">Choose a security question:</label>
+                    <select id="ques" name="d_securityques" required>
+                        <option value="">Select a question</option>
+                        <option value="favteach">Who is your favourite teacher?</option>
+                        <option value="sport">What is your favourite sport?</option>
+                        <option value="gname">What is your grandfather's name?</option>
+                        <option value="color">What color do you like the most?</option>
+                    </select>
+
+                    <label>Security Answer:</label>
+                    <input type="text" placeholder="Enter Answer" name="d_securityans" required>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+
+         <!-- Footer Section -->
+         <footer>
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h2>About Us</h2>
+                    <p>We are a community dedicated to combining fitness with environmental care. Learn more about our mission and vision.</p>
+                </div>
+                <div class="footer-section">
+                    <h2>Quick Links</h2>
+                    <ul>
+                        <li><a href="UserLogin.html">User Login</a></li>
+                        <li><a href="Donorlogin.html">Donor Login</a></li>
+                        <li><a href="Events.css">Events</a></li>
+                        <li><a href="Gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h2>Contact Us</h2>
+                    <p>Email: <a href="mailto:info@ploggingwebsite.com">info@ploggingwebsite.com</a></p>
+                    <p>Phone: +123 456 7890</p>
+                </div>
+                <div class="footer-section">
+                    <h2>Follow Us</h2>
+                    <a href="https://www.facebook.com" class="social-media-icon">Facebook</a>
+                    <a href="https://x.com/home=en" class="social-media-icon">Twitter</a>
+                    <a href="https://www.instagram.com/" class="social-media-icon">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PlogPatrol. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

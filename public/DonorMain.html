@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plogging Website - Donor MainPage</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/DonorMain.css">
+</head>
+<body>
+
+    <div class="loader" id="loader">
+        <div class="heart"></div>
+        <h1>Thank You for Your Generosity!</h1>
+    </div>
+    
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+        <img src="images/BLogo.png" alt="Logo" class="logo">
+        <nav class="nav-links">
+            <a href="Loader.html">Home</a>
+            <a href="#">Donation</a>
+            <a href="UserLogin.html">User Login</a>
+            <a href="Events.html">Events</a>
+            <a href="Gallery.html">Gallery</a>  
+            <a href="Donorlogin.html">Logout</a>
+        </nav>
+    </div>
+<br>
+    <!-- Main Content -->
+    <div class="main-container">
+        <div class="container">
+            <div class="split left">
+                <h1>Goods Donation</h1><br>
+                <h4>Your generosity can be the spark that ignites change!<br> Donate goods today and help us plog our way to a healthier planet.</h4><br>
+                <a href="GoodsCategory.html" class="btn">Donate Now</a>
+            </div>
+            <div class="split right">
+                <h1>Cash Donation</h1><br>
+                <h4>Together, we can make a difference! <br>Donate today and help us turn your generosity into action—clean parks, pristine beaches, and litter-free neighborhoods.</h4><br>
+                <a href="UPI.html" class="btn">Donate Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2>About Us</h2>
+                <p>We combine fitness with environmental care. Learn more about our mission.</p>
+            </div>
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="UserLogin.html">User Login</a></li>
+                    <li><a href="Donorlogin.html">Donor Login</a></li>
+                    <li><a href="Events.html">Events</a></li>
+                    <li><a href="Gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h2>Contact Us</h2>
+                <p>Email: <a href="mailto:info@ploggingwebsite.com">info@ploggingwebsite.com</a></p>
+                <p>Phone: +123 456 7890</p>
+            </div>
+            <div class="footer-section">
+                <h2>Follow Us</h2>
+                <a href="https://www.facebook.com" class="social-media-icon">Facebook</a>
+                <a href="https://x.com/home=en" class="social-media-icon">Twitter</a>
+                <a href="https://www.instagram.com/" class="social-media-icon">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 PlogPatrol. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/DonarMain.js"></script>
+    <script>
+        window.addEventListener('load', function() {
+            document.getElementById('loader').style.display = 'none';
+        });
+    </script>
+</body>
+
+</html>

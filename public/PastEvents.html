@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plogging Website - Plogger Details</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/AdminLogin.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .table-container {
+            margin: 20px auto 60px;
+            margin-top: 100px;
+            padding: 40px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 90%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #4e97f1e7;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Styles for the status column */
+        .status-column {
+            font-weight: bold; 
+        }
+
+        .status-active {
+            color: green;
+        }
+
+        .status-inactive {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Content Wrapper -->
+    <div id="content">
+        <!-- Dashboard Section -->
+        <div class="dashboard">
+            <img src="images/BLogo.png" alt="Logo" class="logo">
+            <nav class="nav-links">
+                <a href="Loader.html">Home</a>
+                <a href="PloggerDetails.html">Plogger Details</a>
+                <a href="DonorDetails.html">Donor Details</a>
+                <a href="EventDetail.html">Event Details</a>
+                <a href="CreateEvent.html">Create New Events</a>
+                <a href="PastEvents.html">Past Events</a>
+                <a href="UpcomingEvents.html">Upcoming Events</a>
+                <a href="Gallery.html">Gallery</a>
+                <a href="AdminLogin.html">Logout</a>
+            </nav>
+        </div>
+
+        <!-- Plogger Details Table -->
+        <div class="table-container">
+           <center><h1>All Plogger Details</h1></center> <br>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Serial No</th>
+                        <th>Event Name</th>
+                        <th>Date</th>
+                        <th>Day</th>
+                        <th>Time</th>
+                        <th>Location</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody id="eventTableBody">
+
+            </table>
+        </div>
+
+        <!-- Footer Section -->
+        <footer>
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h2>About Us</h2>
+                    <p>We are a community dedicated to combining fitness with environmental care. Learn more about our mission and vision.</p>
+                </div>
+                <div class="footer-section">
+                    <h2>Quick Links</h2>
+                    <ul>
+                        <li><a href="UserLogin.html">User Login</a></li>
+                        <li><a href="Donorlogin.html">Donor Login</a></li>
+                        <li><a href="Events.html">Events</a></li>
+                        <li><a href="Gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h2>Contact Us</h2>
+                    <p>Email: <a href="mailto:info@ploggingwebsite.com">info@ploggingwebsite.com</a></p>
+                    <p>Phone: +123 456 7890</p>
+                </div>
+                <div class="footer-section">
+                    <h2>Follow Us</h2>
+                    <a href="https://www.facebook.com" class="social-media-icon">Facebook</a>
+                    <a href="https://twitter.com" class="social-media-icon">Twitter</a>
+                    <a href="https://www.instagram.com" class="social-media-icon">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PlogPatrol. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript to dynamically load data into the table -->
+    // JavaScript to dynamically load data into the table
+<script>
+    // Fetch past events from the server
+    fetch('/PastEvents')
+    .then(response => response.json())
+    .then(data => {
+        console.log(data); // Optional: Check if the data is correct in the console
+        const tableBody = document.getElementById('eventTableBody');
+        tableBody.innerHTML = '';  // Clear existing content if any
+
+        // Loop through the data and create table rows
+        data.forEach(event => {
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${event.e_srno}</td>
+                <td>${event.e_name}</td>
+                <td>${event.e_date}</td>
+                <td>${event.e_day}</td>
+                <td>${event.e_time}</td>
+                <td>${event.e_loc}</td>
+                <td>${event.e_desc}</td>
+            `;
+            tableBody.appendChild(row);
+        });
+    })
+    .catch(error => console.error('Error fetching past events:', error));
+</script>
+
+</body>
+</html>

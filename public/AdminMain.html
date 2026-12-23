@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plogging Website - About Us</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/AdminMain.css">
+
+</head>
+<body>
+    <!-- Main Content -->
+    <div id="content">
+        <div class="dashboard">
+            <img src="images/BLogo.png" alt="Logo" class="logo">
+            <nav class="nav-links">
+                <a href="Loader.html">Home</a>
+                <a href="PloggerDetails.html">Plogger Details</a>
+                <a href="DonorDetails.html">Donor Details</a>
+                <a href="EventDetail.html">Event Details</a>
+                <a href="CreateEvent.html">Create New Events</a>
+                <a href="PastEvents.html">Past Events</a>
+                <a href="UpcomingEvents.html">Upcoming Events</a>
+                <a href="Gallery.html">Gallery</a>
+                <a href="AdminLogin.html">Logout</a>
+            </nav>
+        </div>
+
+        <!-- Stats Boxes -->
+        <div class="stats-container">
+            <div class="stats-box">
+                <h3>Users Joined</h3>
+                <p id="users-joined">500</p>
+            </div>
+            <div class="stats-box">
+                <h3>Donors Joined</h3>
+                <p id="donors-joined">120</p>
+            </div>
+            <div class="stats-box">
+                <h3>Events Created</h3>
+                <p id="events-created">30</p>
+            </div>
+        </div>
+        
+        <!-- Footer Section -->
+        <footer>
+            <div class="footer-container">  
+                <div class="footer-section">
+                    <h2>About Us</h2>
+                    <p>We are a community dedicated to combining fitness with environmental care. Learn more about our mission and vision.</p>
+                </div>
+                <div class="footer-section">
+                    <h2>Quick Links</h2>
+                    <ul>
+                        <li><a href="UserLogin.html">User Login</a></li>
+                        <li><a href="Donorlogin.html">Donor Login</a></li>
+                        <li><a href="Events.html">Events</a></li>
+                        <li><a href="Gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h2>Contact Us</h2>
+                    <p>Email: <a href="mailto:info@ploggingwebsite.com">info@ploggingwebsite.com</a></p>
+                    <p>Phone: +123 456 7890</p>
+                </div>
+                <div class="footer-section">
+                    <h2>Follow Us</h2>
+                    <a href="https://www.facebook.com" class="social-media-icon">Facebook</a>
+                    <a href="https://x.com/home=en" class="social-media-icon">Twitter</a>
+                    <a href="https://www.instagram.com/" class="social-media-icon">Instagram</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PlogPatrol. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+    <script>
+        // Fetch counts from the server
+        fetch('/getCounts')
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                return response.json();
+            })
+            .then(data => {
+                document.getElementById('users-joined').innerText = data.userCount; // Use userCount
+                document.getElementById('donors-joined').innerText = data.donorCount; // Use donorCount
+                document.getElementById('events-created').innerText = data.eventCount; // Use eventCount
+            })
+            .catch(error => console.error('Error fetching counts:', error));
+    </script>
+    
+</body>
+</html>

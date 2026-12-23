@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plogging Website - About Us</title>
+    <link rel="stylesheet" href="loader.css">
+    <!-- Consider using a lightweight font from Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/loader.css"> <!-- Link to your custom CSS file -->
+</head>
+<body>
+    <div id="loader">
+        <img src="images/TLogo.png" alt="Logo" id="loader-logo">
+        <p id="loader-tagline">Step Up, Clean Up.</p>
+    </div>
+
+    <!-- Main Content -->
+    <div id="content" style="display: none;">
+        <div class="dashboard">
+            <img src="images/BLogo.png" alt="Logo" class="logo">
+            <nav class="nav-links">
+                <a href="AdminLogin.html">Admin</a>
+                <a href="UserLogin.html">User Login</a>
+                <a href="Donorlogin.html">Donor Login</a>
+                <a href="Events.html">Events</a>
+                <a href="Gallery.html">Gallery</a>
+            </nav>
+        </div>
+
+        <div class="container">
+            <h1>About Us</h1>
+            <div class="info-boxes">
+                <!-- Our Story -->
+                <div class="info-box">
+                    <div class="icon">📖</div> <!-- Use an appropriate icon or image -->
+                    <h2>Our Story</h2>
+                    <p>Plogging began as a simple idea: combining the benefits of jogging with the need for environmental care. What started as a small community effort has grown into a global movement, inspiring countless individuals to run, pick up litter, and make a difference.</p>
+                </div>
+
+                <!-- Our Mission -->
+                <div class="info-box">
+                    <div class="icon">🎯</div> <!-- Use an appropriate icon or image -->
+                    <h2>Our Mission</h2>
+                    <p>Our mission is to blend physical fitness with environmental stewardship through plogging. We organize events that not only promote a healthier lifestyle but also contribute to cleaner, greener communities.</p>
+                </div>
+
+                <!-- What is Plogging? -->
+                <div class="info-box">
+                    <div class="icon">🏃</div> <!-- Use an appropriate icon or image -->
+                    <h2>What is Plogging?</h2>
+                    <p>Plogging is the act of jogging while picking up litter. It’s a fun and effective way to combine exercise with environmental activism, ensuring that our public spaces remain clean and beautiful.</p>
+                </div>
+
+                <!-- Our Vision -->
+                <div class="info-box">
+                    <div class="icon">🌍</div> <!-- Use an appropriate icon or image -->
+                    <h2>Our Vision</h2>
+                    <p>We strive for a world where every step forward helps protect our environment. Our vision is a future where plogging is a routine part of life, and every individual takes responsibility for the cleanliness of their surroundings.</p>
+                </div>
+
+                <!-- Our Values -->
+                <div class="info-box">
+                    <div class="icon">💚</div> <!-- Use an appropriate icon or image -->
+                    <h2>Our Values</h2>
+                    <p><strong>Environmental Responsibility:</strong> We are dedicated to reducing waste and pollution.<br>
+                    <strong>Health and Wellness:</strong> We believe in the power of exercise to improve both physical and mental health.<br>
+                    <strong>Community Engagement:</strong> We aim to unite people through meaningful action and collective efforts.</p>
+                </div>
+
+                <!-- Impact and Achievements -->
+                <div class="info-box">
+                    <div class="icon">🏆</div> <!-- Use an appropriate icon or image -->
+                    <h2>Impact and Achievements</h2>
+                    <p>Since our inception, we’ve organized over 100 plogging events, collected thousands of bags of trash, and engaged thousands of participants. Our efforts have made a tangible difference in our communities and beyond.</p>
+                </div>
+
+                <!-- How You Can Get Involved -->
+                <div class="info-box">
+                    <div class="icon">🤝</div> <!-- Use an appropriate icon or image -->
+                    <h2>How You Can Get Involved</h2>
+                    <p>Join our upcoming events, become a volunteer, or support our cause through donations. Every action helps us move closer to a cleaner, healthier world.</p>
+                </div>
+
+                <!-- Meet the Team -->
+                <div class="info-box">
+                    <div class="icon">👥</div> <!-- Use an appropriate icon or image -->
+                    <h2>Meet the Team</h2>
+                    <p>Our dedicated team includes passionate individuals committed to making a difference. Meet our founder, community leaders, and volunteers who drive our mission forward.</p>
+                </div>
+            </div>
+
+            <div class="call-to-action">
+                <a href="UserRegistration.html">Join Our Community</a>
+            </div>
+
+            <!-- Example images section -->
+            <div class="slider-container">
+                <div class="slider">
+                    <img src="images/Img1.jpg" alt="Plogging Event 1">
+                    <img src="images/Img2.jpg" alt="Plogging Event 2">
+                    <img src="images/Img3.jpg" alt="Plogging Event 3">
+                    <img src="images/Img4.jpg" alt="Plogging Event 4">
+                    <img src="images/Img5.jpg" alt="Plogging Event 5">
+                    <img src="images/Img6.jpg" alt="Plogging Event 6">
+                    <img src="images/Img7.jpg" alt="Plogging Event 7">
+                </div>
+                <button class="prev" onclick="prevSlide()">&#10094;</button>
+                <button class="next" onclick="nextSlide()">&#10095;</button>
+                <div class="thumbnails">
+                    <img src="images/Img1.jpg" alt="Thumbnail 1" onclick="showSlide(0)">
+                    <img src="images/Img2.jpg" alt="Thumbnail 2" onclick="showSlide(1)">
+                    <img src="images/Img3.jpg" alt="Thumbnail 3" onclick="showSlide(2)">
+                    <img src="images/Img4.jpg" alt="Thumbnail 4" onclick="showSlide(3)">
+                    <img src="images/Img5.jpg" alt="Thumbnail 5" onclick="showSlide(4)">
+                    <img src="images/Img6.jpg" alt="Thumbnail 6" onclick="showSlide(5)">
+                    <img src="images/Img7.jpg" alt="Thumbnail 7" onclick="showSlide(6)">
+                </div>
+            </div>
+            
+        </div>
+    </div>
+<footer>
+    <div class="footer-container">
+        <div class="footer-section">
+            <h2>About Us</h2>
+            <p>We are a community dedicated to combining fitness with environmental care. Learn more about our mission and vision.</p>
+        </div>
+        <div class="footer-section">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="UserLogin.html">User Login</a></li>
+                <li><a href="Donorlogin.html">Donor Login</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h2>Contact Us</h2>
+            <p>Email: <a href="mailto:info@ploggingwebsite.com">info@ploggingwebsite.com</a></p>
+            <p>Phone: +123 456 7890</p>
+        </div>
+        <div class="footer-section">
+            <h2>Follow Us</h2>
+            <a href="" class="social-media-icon">Facebook</a>
+            <a href="https://x.com/home=en" class="social-media-icon">Twitter</a>
+            <a href="https://www.instagram.com/" class="social-media-icon">Instagram</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2024 PlogPatrol. All Rights Reserved.</p>
+    </div>
+</footer>
+
+    <script src="js/loader.js"></script> <!-- Link to your JavaScript file -->
+
+</body>
+</html>

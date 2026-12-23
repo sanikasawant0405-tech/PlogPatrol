@@ -1,0 +1,264 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+/* Loader Styling */
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999; /* Above all other content */
+    backdrop-filter: blur(5px); /* Optional blur effect */
+}
+
+.heart {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    background-color: #ff4d4d;
+    animation: pulse 0.5s infinite; /* Faster pulse timing */
+    transform: rotate(-45deg);
+    margin: 20px;
+}
+
+.heart::before,
+.heart::after {
+    content: '';
+    width: 60px;
+    height: 60px;
+    background-color: #ff4d4d;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.heart::before {
+    left: 0;
+    top: -30px; /* Adjust for vertical alignment */
+}
+
+.heart::after {
+    left: 30px; /* Adjust for horizontal alignment */
+}
+
+/* Heartbeat Animation */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1) rotate(-45deg);
+    }
+    50% {
+        transform: scale(1.2) rotate(-45deg); /* More pronounced pulse */
+    }
+}
+
+/* Text below loader */
+.loader h1 {
+    font-family: 'Roboto', sans-serif;
+    color: #093b11;
+    font-size: 1.5rem;
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+/* Dashboard Styling */
+.dashboard {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: #b3f14eac;
+    color: black;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.logo {
+    width: 100px;
+}
+
+.nav-links {
+    margin-left: auto;
+    display: flex;
+}
+
+.nav-links a {
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ff4500;
+    transform: scale(1.1);
+}
+
+.main-container {
+    text-align: center;
+    padding: 80px 20px 20px; /* Adjust padding for the dashboard height */
+}
+
+/* Donation Categories Styling */
+/* Donation Categories Styling */
+.container {
+    display: flex;
+    height: 80vh;
+    width: 100%; /* Ensure full width */
+    background: white;
+}
+
+.split {
+    flex: 1; /* Equal flex for both sides */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: flex 0.5s ease; /* Smooth transition */
+    margin: 0 10px; /* Add horizontal margin for the gap */
+}
+
+/* Adjust the hover effect to account for the gap */
+.split:hover {
+    flex: 1.5; /* Increase size on hover */
+}
+
+/* Adjusting defocused split */
+.split:not(:hover) {
+    flex: 1; /* Keep equal sizing when not hovered */
+}
+
+
+.split h1, .split h4 {
+    position: relative;
+    z-index: 2; /* Ensure text appears above overlay */
+    color: white;
+}
+
+.split.left {
+    width: 50%; /* or any suitable width */
+    height: 80vh; /* or any suitable height */
+    background: url("/images/Goods.jpg") no-repeat center center/cover;
+}
+
+
+.split.left::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Black overlay with 50% transparency */
+    z-index: 1; /* Ensures the overlay is above the background image */
+}
+
+.split.right {
+    width: 50%; /* or any suitable width */
+    height: 80vh; /* or any suitable height */
+    background: url("/images/UPI.jpg") no-repeat center center/cover;
+}
+
+.split.right::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Black overlay with 50% transparency */
+    z-index: 1;
+}
+
+/* Ensure that the buttons appear on top of the overlay */
+.split .btn {
+    position: relative;
+    z-index: 2;
+}
+
+/* Button Styling */
+.btn {
+    padding: 10px 20px;
+    background-color: #093b11;
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px solid white;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #4b751f;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #b3f14eac;
+    padding: 20px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    gap: 50px; /* Add gap between footer sections */
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+}
+
+.footer-section h2 {
+    border-bottom: 2px solid black;
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    background-color: #b3f14edd;
+    padding: 10px;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+/* Responsive Styling */
+@media (max-width: 800px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .split {
+        width: 100%;
+        height: 50vh;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
