@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fruit Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f5f5f5;
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column; /* THIS is the key change */
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            width: 200px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        button {
+            margin: 5px;
+            padding: 5px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .buy {
+            background: green;
+            color: white;
+        }
+
+        .delete {
+            background: red;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🍓 Fruit Shop</h1>
+    <div class="container" id="fruitContainer"></div>
+
+    <script>
+        const fruits = [
+            "Apple",
+            "Banana",
+            "Mango",
+            "Orange",
+            "Grapes",
+            "Pineapple",
+            "Strawberry",
+            "Watermelon"
+        ];
+
+        const container = document.getElementById("fruitContainer");
+
+        function renderFruits() {
+            container.innerHTML = "";
+
+            fruits.forEach((fruit, index) => {
+                const card = document.createElement("div");
+                card.className = "card";
+
+                card.innerHTML = `
+                    <h3>${fruit}</h3>
+                    <button class="buy" onclick="buyFruit(${index})">Buy</button>
+                    <button class="delete" onclick="deleteFruit(${index})">Delete</button>
+                `;
+
+                container.appendChild(card);
+            });
+        }
+
+        function buyFruit(index) {
+            alert(fruits[index] + " purchased!");
+            fruits.splice(index, 1);
+            renderFruits();
+        }
+
+        function deleteFruit(index) {
+            fruits.splice(index, 1);
+            renderFruits();
+        }
+
+        renderFruits();
+    </script>
+
+</body>
+</html>
